@@ -1,0 +1,14 @@
+name = "hono-api"
+main = "src/index.ts"
+compatibility_date = "2024-09-24"
+
+[vars]
+ENV = "dev"
+ADMIN_SECRET = "changeme"
+
+[[d1_databases]]
+binding = "DB"             # available in worker as env.DB
+database_name = "QUIZ_DB"
+database_id = "aad09ae3-2ce0-44ae-bf43-bff0a4c8eb78"
+
+

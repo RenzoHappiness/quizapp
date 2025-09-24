@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adaptive Quiz-Anwendung (lokal)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #333;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header p {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .status-indicator {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            font-size: 0.9em;
+        }
+
+        .status-online {
+            color: #4caf50;
+        }
+
+        .status-offline {
+            color: #ff9800;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: currentColor;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+
+        .age-group-selection {
+            margin-bottom: 30px;
+        }
+
+        .age-group-selection h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .age-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .age-button {
+            padding: 20px;
+            border: 2px solid #ddd;
+            border-radius: 15px;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            font-size: 1.1em;
+            font-weight: 600;
+        }
+
+        .age-button:hover {
+            border-color: #667eea;
+            transform: translateY(-2px);
+        }
+
+        .age-button.active {
+            border-color: #667eea;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .data-source-selection {
+            margin-bottom: 20px;
+        }
+
+        .data-source-selection h4 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1em;
+        }
+
+        .source-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px;
+        }
+
+        .source-button {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        .source-button:hover {
+            border-color: #667eea;
+        }
+
+        .source-button.active {
+            border-color: #667eea;
+            background: #f0f4ff;
+            color: #667eea;
+        }
+
+        .progress-box {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .progress-box h3 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .progress-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        .start-button {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            border-radius: 15px;
+            font-size: 1.2em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .start-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+
+        .start-button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+
+        .quiz-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #e0e0e0;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            transition: width 0.3s ease;
+        }
+
+        .current-stats {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        .question-box {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .question-source {
+            font-size: 0.7em;
+            color: #888;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .question-category {
+            font-size: 0.8em;
+            color: #888;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .question-text {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #333;
+            line-height: 1.4;
+        }
+
+        .answers {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .answer-button {
+            padding: 15px 20px;
+            border: 2px solid #ddd;
+            border-radius: 12px;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: left;
+            font-size: 1em;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .answer-button:hover:not(:disabled) {
+            border-color: #667eea;
+            background: #f0f4ff;
+        }
+
+        .answer-button.correct {
+            border-color: #4caf50;
+            background: #e8f5e8;
+            color: #2e7d32;
+        }
+
+        .answer-button.incorrect {
+            border-color: #f44336;
+            background: #ffebee;
+            color: #c62828;
+        }
+
+        .answer-button.neutral {
+            border-color: #ddd;
+            background: #f5f5f5;
+            color: #999;
+        }
+
+        .result-feedback {
+            text-align: center;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+
+        .result-feedback.correct {
+            background: #e8f5e8;
+            color: #2e7d32;
+        }
+
+        .result-feedback.incorrect {
+            background: #ffebee;
+            color: #c62828;
+        }
+
+        .results-container {
+            text-align: center;
+        }
+
+        .results-title {
+            font-size: 2em;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .session-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-box {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .difficulty-badge {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 6px;
+            font-size: 0.8em;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .difficulty-very-easy { background: #d6f5d6; color: #1b5e20; }
+        .difficulty-easy { background: #c8e6c9; color: #2e7d32; }
+        .difficulty-medium { background: #fff3c4; color: #f57c00; }
+        .difficulty-hard { background: #ffcdd2; color: #c62828; }
+        .difficulty-very-hard { background: #ffb3ba; color: #8e0000; }
+
+        .error-message {
+            background: #ffebee;
+            color: #c62828;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid #f44336;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+                padding: 20px;
+            }
+            
+            .session-stats {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="startScreen">
+            <div class="header">
+                <h2>🎯</h2>
+                <h1> Adaptive Quiz</h1>
+                <p>Full-Stack-Anwendung mit Live-API-Integration</p>
+            </div>
+
+            <!-- Backend Status -->
+            <div id="backendStatus" class="status-indicator">
+                <div class="status-dot"></div>
+                <span id="statusText">Verbinde mit Backend...</span>
+            </div>
+
+            <!-- Age Group Selection -->
+            <div class="age-group-selection">
+                <h3>Altersgruppe auswählen:</h3>
+                <div class="age-buttons">
+                    <div class="age-button" onclick="selectAgeGroup('kids')">
+                        🌟 Kinder
+                    </div>
+                    <div class="age-button active" onclick="selectAgeGroup('adult')">
+                        🎯 Erwachsene
+                    </div>
+                </div>
+            </div>
+
+            <!-- Data Source Selection -->
+            <div class="data-source-selection">
+                <h4>Fragenquelle wählen:</h4>
+                <div class="source-buttons">
+                    <div class="source-button active" onclick="selectSource('mixed')">🔄 Gemischt</div>
+                    <div class="source-button" onclick="selectSource('local')">📁 Lokal</div>
+                    <div class="source-button" onclick="selectSource('tech')">💻 Tech-Quiz</div>
+                </div>
+            </div>
+
+            <!-- Progress Display -->
+            <div id="progressDisplay" class="progress-box">
+                <h3>Ihr Fortschritt:</h3>
+                <div class="progress-stats">
+                    <div>Fragen beantwortet: <span id="totalQuestions">0</span></div>
+                    <div>Richtige Antworten: <span id="correctAnswers">0</span></div>
+                    <div>Beste Serie: <span id="bestStreak">0</span></div>
+                    <div>Schwierigkeit: <span id="currentDifficulty" class="difficulty-badge difficulty-easy">Easy</span></div>
+                </div>
+            </div>
+
+            <!-- Error Messages -->
+            <div id="errorMessage" class="error-message hidden">
+                <strong>Hinweis:</strong> Konnte Fragen nicht laden. Bitte questions.json prüfen.
+            </div>
+
+            <!-- Loading -->
+            <div id="loading" class="loading">
+                <div>🔄 Lade Fragen...</div>
+            </div>
+
+            <button class="start-button" onclick="startQuiz()" id="startButton">Quiz starten</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quizScreen" class="hidden">
+            <div class="quiz-header">
+                <span>Frage <span id="questionNumber">1</span>/10</span>
+                <span>⏱️ <span id="difficultyDisplay" class="difficulty-badge difficulty-easy">Easy</span></span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 10%"></div>
+            </div>
+
+            <div class="current-stats">
+                <span>Aktuelle Serie: <span id="currentStreak">0</span></span>
+                <span>Beste Serie: <span id="displayBestStreak">0</span></span>
+            </div>
+
+            <div class="question-box">
+                <div class="question-source" id="questionSource">Quelle: API</div>
+                <div class="question-category" id="questionCategory">Kategorie</div>
+                <div class="question-text" id="questionText">Frage wird geladen...</div>
+            </div>
+
+            <div class="answers" id="answersContainer">
+                <!-- Antworten werden hier dy  amisch eingefügt -->
+            </div>
+
+            <div id="resultFeedback" class="result-feedback hidden">
+                <!-- Feedback wird hier dynamisch angezeigt -->
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="resultsScreen" class="hidden">
+            <div class="results-container">
+                <div class="header">
+                    <h2 class="results-title">🏆 Quiz beendet!</h2>
+                    <p id="performanceMessage">Gut gemacht!</p>
+                </div>
+
+                <div class="session-stats">
+                    <div class="stat-box">
+                        <div class="stat-number" style="color: #4caf50;" id="sessionCorrect">8</div>
+                        <div class="stat-label">Richtige Antworten</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number" style="color: #2196f3;" id="sessionAccuracy">80%</div>
+                        <div class="stat-label">Genauigkeit</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number" style="color: #ff9800;" id="avgTime">2.5s</div>
+                        <div class="stat-label">Ø Zeit pro Frage</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number" style="color: #9c27b0;" id="finalDifficulty">Medium</div>
+                        <div class="stat-label">Erreichte Schwierigkeit</div>
+                    </div>
+                </div>
+
+                <div class="progress-box">
+                    <h3>Gesamt-Statistiken:</h3>
+                    <div class="progress-stats">
+                        <div>Gesamte Fragen: <span id="totalQuestionsResult">0</span></div>
+                        <div>Richtige Antworten: <span id="correctAnswersResult">0</span></div>
+                        <div>Beste Serie: <span id="bestStreakResult">0</span></div>
+                        <div>Aktuelle Serie: <span id="currentStreakResult">0</span></div>
+                    </div>
+                </div>
+
+                <div id="sourcesUsed" class="progress-box">
+                    <h3>Verwendete Quellen:</h3>
+                    <div id="sourcesList"></div>
+                </div>
+
+                <button class="start-button" onclick="resetQuiz()">🔄 Neues Quiz starten</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+
+        // Lokaler Modus: keine externen APIs
+        const TOTAL_QUESTIONS = 10;
+
+        // Globale Variablen
+        let currentAgeGroup = 'adult';
+        let currentSource = 'mixed';
+        let currentQuestionIndex = 0;
+        let currentQuestion = null;
+        let sessionAnswers = [];
+        let sessionTimes = [];
+        let sessionSources = [];
+        let questionStartTime = 0;
+        let selectedAnswer = null;
+        let showingResult = false;
+        let backendAvailable = false;
+        let isAdaptiveMode = true;
+        let currentDifficulty = 'easy';
+
+        // Fortschritt Tracking
+        let progress = {
+            totalQuestions: 0,
+            correctAnswers: 0,
+            currentStreak: 0,
+            bestStreak: 0,
+            averageTime: 0,
+            difficultyLevel: 'very-easy',
+            ageGroup: 'adult'
+        };
+
+
+
+        // Lokale Datei laden > TODO: Später wieder hinzufügen
+        async function loadLocalQuestionsFromFile() {
+            try {
+                const resp = await fetch('questions.json', { cache: 'no-store' });
+                if (!resp.ok) throw new Error('questions.json nicht gefunden');
+                const data = await resp.json();
+                if (!Array.isArray(data)) throw new Error('Ungültiges JSON-Format');
+                return data.map((q, i) => ({
+                    id: q.id || `local_${i}`,
+                    question: q.question,
+                    options: q.options,
+                    correct: typeof q.correct === 'number' ? q.correct : (Array.isArray(q.options) ? q.options.findIndex(o => o && o.isCorrect) : 0),
+                    difficulty: q.difficulty || 'easy',
+                    category: q.category || 'general',
+                    ageGroup: (q.audience === 'kids' || q.ageGroup === 'kids') ? 'kids' : 'adult',
+                    locale: q.locale || 'de-DE',
+                    explanation: q.explanation || '',
+                    tags: Array.isArray(q.tags) ? q.tags : [],
+                    source: 'local'
+                }));
+            } catch (e) {
+                return [];
+            }
+        }
+
+        // Lokale Daten
+
+        // Fragen laden (mit Fallback) > TODO: Später wieder hinzufügen
+        async function loadQuestions() {
+            showLoading(true);
+            
+            try {
+                // Fragen aus lokaler Datei > TODO: Später wieder hinzufügen
+                const fileQuestions = await loadLocalQuestionsFromFile();
+                if (fileQuestions.length > 0) {
+                    hideError();
+                    let filtered = fileQuestions;
+                    // Altersgruppe > TODO: Später wieder hinzufügen
+                    filtered = filtered.filter(q => q.ageGroup === currentAgeGroup);
+                    // Quelle/Modus filtern > TODO: Später wieder hinzufügen
+                    if (currentSource === 'tech') {
+                        filtered = filtered.filter(q => ['informatik', 'webentwicklung', 'programmierung', 'computer', 'software', 'hardware', 'netzwerk', 'datenbanken', 'algorithmen', 'ki'].includes(String(q.category).toLowerCase()));
+                    }
+                    if (currentSource === 'local') {
+                        // bereits lokal; keine weitere Einschränkung außer Alter > TODO: Später wieder hinzufügen
+                    }
+                    if (currentSource === 'mixed') {
+                        // gemischt: keine zusätzliche Einschränkung außer Alter > TODO: Später wieder hinzufügen
+                    }
+                    // Für TECH: niemals auf nicht-Tech zurückfallen > TODO: Später wieder hinzufügen
+                    if (currentSource === 'tech' && filtered.length === 0) {
+                        showError('Keine Tech-Fragen gefunden. Bitte Kategorien in questions.json prüfen.');
+                        return shuffleArray(fileQuestions).slice(0, Math.min(fileQuestions.length, TOTAL_QUESTIONS));
+                    }
+                    // Auf Zielanzahl auffüllen (durch Wiederholen, ohne harte Duplikatsprüfung)
+                    const pool = shuffleArray(filtered.length ? filtered : fileQuestions);
+                    const out = [];
+                    while (out.length < TOTAL_QUESTIONS && (pool.length > 0)) {
+                        out.push(pool[out.length % pool.length]);
+                        if (pool.length === 0) break;
+                    }
+                    return out.slice(0, TOTAL_QUESTIONS);
+                }
+                throw new Error('Keine lokalen Fragen gefunden');
+            } catch (error) {
+                console.warn('Konnte questions.json nicht laden:', (error && error.message) || error);
+                showError('questions.json nicht gefunden oder fehlerhaft. Bitte Datei prüfen.');
+                return [];
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        // UI Update Funktionen
+
+        function updateBackendStatus(isOnline) {
+            const statusContainer = document.getElementById('backendStatus');
+            const statusText = document.getElementById('statusText');
+            
+            if (isOnline) {
+                statusContainer.className = 'status-indicator status-online';
+                statusText.textContent = 'Backend verbunden - Live API aktiv';
+            } else {
+                statusContainer.className = 'status-indicator status-offline';
+                statusText.textContent = 'Backend offline - Lokaler Modus';
+            }
+        }
+
+        function showLoading(show) {
+            const loading = document.getElementById('loading');
+            const startButton = document.getElementById('startButton');
+            
+            if (show) {
+                loading.classList.remove('hidden');
+                startButton.disabled = true;
+                startButton.textContent = 'Lädt...';
+            } else {
+                loading.classList.add('hidden');
+                startButton.disabled = false;
+                startButton.textContent = 'Quiz starten';
+            }
+        }
+
+        function showError(message) {
+            const errorDiv = document.getElementById('errorMessage');
+            errorDiv.innerHTML = `<strong>Hinweis:</strong> ${message}`;
+            errorDiv.classList.remove('hidden');
+        }
+
+        function hideError() {
+            document.getElementById('errorMessage').classList.add('hidden');
+        }
+
+        function updateProgressDisplay() {
+            document.getElementById('totalQuestions').textContent = progress.totalQuestions;
+            document.getElementById('correctAnswers').textContent = progress.correctAnswers;
+            document.getElementById('bestStreak').textContent = progress.bestStreak;
+            
+            const difficultyElement = document.getElementById('currentDifficulty');
+            difficultyElement.textContent = progress.difficultyLevel.charAt(0).toUpperCase() + progress.difficultyLevel.slice(1);
+            difficultyElement.className = `difficulty-badge difficulty-${progress.difficultyLevel}`;
+        }
+
+        // Auswahl Funktionen
+
+        function selectAgeGroup(group) {
+            currentAgeGroup = group;
+            progress.ageGroup = group;
+            
+            // UI Update
+            document.querySelectorAll('.age-button').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+
+        function selectSource(source) {
+            currentSource = source;
+            
+            // UI Update
+            document.querySelectorAll('.source-button').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+
+        function toggleAdaptiveMode() {
+            const checkbox = document.getElementById('adaptiveMode');
+            const manualDiv = document.getElementById('manualDifficulty');
+            isAdaptiveMode = checkbox ? !!checkbox.checked : true;
+            if (manualDiv) {
+                manualDiv.style.display = isAdaptiveMode ? 'none' : 'block';
+            }
+        }
+
+        function selectDifficulty(difficulty) {
+            if (isAdaptiveMode) return;
+            currentDifficulty = difficulty;
+            document.querySelectorAll('.difficulty-btn').forEach(btn => btn.classList.remove('active'));
+            if (event && event.target) event.target.classList.add('active');
+        }
+
+        function getCurrentDifficulty() {
+            return isAdaptiveMode ? progress.difficultyLevel : currentDifficulty;
+        }
+
+        // Quiz Logik
+
+        function adjustDifficulty(wasCorrect) {
+            const streak = wasCorrect ? progress.currentStreak + 1 : 0;
+            let newDifficulty = progress.difficultyLevel;
+            
+            // Schwierigkeit erhöhen nach 3 richtigen Antworten in Folge
+            if (streak >= 3 && progress.difficultyLevel === 'easy') {
+                newDifficulty = 'medium';
+            } else if (streak >= 3 && progress.difficultyLevel === 'medium') {
+                newDifficulty = 'hard';
+            }
+            
+            // Schwierigkeit verringern nach 2 falschen Antworten
+            if (!wasCorrect && progress.currentStreak === 0) {
+                if (progress.difficultyLevel === 'hard') {
+                    newDifficulty = 'medium';
+                } else if (progress.difficultyLevel === 'medium') {
+                    newDifficulty = 'easy';
+                }
+            }
+            
+            return newDifficulty;
+        }
+
+        async function startQuiz() {
+            // Reset Session
+            currentQuestionIndex = 0;
+            sessionAnswers = [];
+            sessionTimes = [];
+            // lokale Session
+            
+            try {
+                // Fragen laden
+                const questions = await loadQuestions();
+                if (!questions || questions.length === 0) {
+                    showError('Keine Fragen gefunden. Bitte questions.json prüfen.');
+                    return;
+                }
+                window.currentQuestions = questions; // Global speichern
+                
+                // UI Umschalten
+                document.getElementById('startScreen').classList.add('hidden');
+                document.getElementById('quizScreen').classList.remove('hidden');
+                
+                loadNextQuestion();
+            } catch (error) {
+                console.error('Quiz Start Fehler:', error);
+                showError('Quiz konnte nicht gestartet werden. Bitte versuchen Sie es erneut.');
+            }
+        }
+
+        function loadNextQuestion() {
+            console.log(`🎯 Lade Frage ${currentQuestionIndex + 1}/${TOTAL_QUESTIONS}`);
+            console.log(`📊 Verfügbare Fragen: ${window.currentQuestions ? window.currentQuestions.length : 'undefined'}`);
+            
+            if (currentQuestionIndex >= window.currentQuestions.length || currentQuestionIndex >= TOTAL_QUESTIONS) {
+                console.log(`🏁 Quiz beendet - Index: ${currentQuestionIndex}, Verfügbar: ${window.currentQuestions.length}, Max: ${TOTAL_QUESTIONS}`);
+                endQuiz();
+                return;
+            }
+            
+            currentQuestion = window.currentQuestions[currentQuestionIndex];
+            if (!currentQuestion) {
+                console.error(`❌ Keine Frage bei Index ${currentQuestionIndex}`);
+                endQuiz();
+                return;
+            }
+            
+            console.log(`✅ Lade Frage: "${currentQuestion.question.substring(0, 50)}..."`);
+            
+            // Quelle: lokal
+            
+            // UI Updates
+            document.getElementById('questionNumber').textContent = currentQuestionIndex + 1;
+            document.getElementById('progressFill').style.width = `${((currentQuestionIndex + 1) / TOTAL_QUESTIONS) * 100}%`;
+            document.getElementById('currentStreak').textContent = progress.currentStreak;
+            document.getElementById('displayBestStreak').textContent = progress.bestStreak;
+            
+            const difficultyDisplay = document.getElementById('difficultyDisplay');
+            difficultyDisplay.textContent = progress.difficultyLevel.charAt(0).toUpperCase() + progress.difficultyLevel.slice(1);
+            difficultyDisplay.className = `difficulty-badge difficulty-${progress.difficultyLevel}`;
+            
+            // Frage anzeigen
+            const sourceLabel = currentSource === 'tech' ? 'Lokal (Tech)' : 'Lokal';
+            document.getElementById('questionSource').textContent = `Fragenquelle: ${sourceLabel}`;
+            document.getElementById('questionCategory').textContent = currentQuestion.category;
+            document.getElementById('questionText').textContent = currentQuestion.question;
+            
+            // Antworten erstellen
+            const answersContainer = document.getElementById('answersContainer');
+            answersContainer.innerHTML = '';
+            
+            currentQuestion.options.forEach((option, index) => {
+                const button = document.createElement('button');
+                button.className = 'answer-button';
+                const optionId = typeof option === 'string' ? String(index) : option.id;
+                const optionText = typeof option === 'string' ? option : (option.text || String(option));
+                button.onclick = () => selectAnswer(optionId);
+                button.innerHTML = `<span>${optionText}</span>`;
+                answersContainer.appendChild(button);
+            });
+            
+            // Feedback verstecken
+            document.getElementById('resultFeedback').classList.add('hidden');
+            selectedAnswer = null;
+            showingResult = false;
+            questionStartTime = Date.now();
+        }
+
+        async function selectAnswer(chosenOptionId) {
+            if (selectedAnswer !== null) return;
+            
+            selectedAnswer = chosenOptionId;
+            let correct = false;
+            const idx = (currentQuestion.options && typeof currentQuestion.options[0] === 'object')
+                ? currentQuestion.options.findIndex(o => o.id === chosenOptionId)
+                : parseInt(String(chosenOptionId), 10);
+            correct = idx === currentQuestion.correct;
+            const questionTime = Date.now() - questionStartTime;
+            
+            // Session tracking
+            sessionAnswers.push(correct);
+            sessionTimes.push(questionTime);
+            
+            // Visual feedback
+            const buttons = document.querySelectorAll('.answer-button');
+            buttons.forEach((button) => {
+                if (button === event.currentTarget) {
+                    button.classList.add(correct ? 'correct' : 'incorrect');
+                    button.innerHTML += correct ? '<span>✓</span>' : '<span>✗</span>';
+                } else {
+                    button.classList.add('neutral');
+                }
+                button.onclick = null;
+            });
+            
+            // Progress update
+            const newStreak = correct ? progress.currentStreak + 1 : 0;
+            const newDifficulty = adjustDifficulty(correct);
+            
+            progress.totalQuestions++;
+            progress.correctAnswers += correct ? 1 : 0;
+            progress.currentStreak = newStreak;
+            progress.bestStreak = Math.max(progress.bestStreak, newStreak);
+            progress.difficultyLevel = newDifficulty;
+            progress.averageTime = (progress.averageTime * (progress.totalQuestions - 1) + questionTime) / progress.totalQuestions;
+            
+            saveProgress();
+            
+            // Feedback anzeigen
+            const feedback = document.getElementById('resultFeedback');
+            feedback.className = `result-feedback ${correct ? 'correct' : 'incorrect'}`;
+            feedback.innerHTML = correct ? 
+                '🎉 Richtig!' : 
+                `❌ Falsch!`;
+            feedback.classList.remove('hidden');
+            
+            showingResult = true;
+            
+            // Auto-advance
+            setTimeout(() => {
+                currentQuestionIndex++;
+                loadNextQuestion();
+            }, 2500);
+        }
+
+        function endQuiz() {
+            document.getElementById('quizScreen').classList.add('hidden');
+            document.getElementById('resultsScreen').classList.remove('hidden');
+            
+            // Statistiken berechnen
+            const sessionCorrect = sessionAnswers.filter(Boolean).length;
+            const sessionAccuracy = (sessionCorrect / sessionAnswers.length) * 100;
+            const avgTime = sessionTimes.reduce((a, b) => a + b, 0) / sessionTimes.length / 1000;
+            
+            // Performance message
+            let message = "Übung macht den Meister! 📚";
+            if (sessionAccuracy >= 80) message = "Ausgezeichnet! 🌟";
+            else if (sessionAccuracy >= 60) message = "Gut gemacht! 👍";
+            else if (sessionAccuracy >= 40) message = "Weiter so! 💪";
+            
+            // UI Updates
+            document.getElementById('performanceMessage').textContent = message;
+            document.getElementById('sessionCorrect').textContent = sessionCorrect;
+            document.getElementById('sessionAccuracy').textContent = `${sessionAccuracy.toFixed(0)}%`;
+            document.getElementById('avgTime').textContent = `${avgTime.toFixed(1)}s`;
+            document.getElementById('finalDifficulty').textContent = progress.difficultyLevel.charAt(0).toUpperCase() + progress.difficultyLevel.slice(1);
+            
+            document.getElementById('totalQuestionsResult').textContent = progress.totalQuestions;
+            document.getElementById('correctAnswersResult').textContent = progress.correctAnswers;
+            document.getElementById('bestStreakResult').textContent = progress.bestStreak;
+            document.getElementById('currentStreakResult').textContent = progress.currentStreak;
+            
+            // Quellen-Box ausblenden (nur lokal)
+            const sourcesUsed = document.getElementById('sourcesUsed');
+            if (sourcesUsed) sourcesUsed.classList.add('hidden');
+        }
+
+        function resetQuiz() {
+            document.getElementById('resultsScreen').classList.add('hidden');
+            document.getElementById('startScreen').classList.remove('hidden');
+            updateProgressDisplay();
+            hideError();
+        }
+
+        // Utility Funktionen
+
+        function shuffleArray(array) {
+            const shuffled = [...array];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
+
+        // LocalStorage Funktionen
+        function loadProgress() {
+            const saved = localStorage.getItem('quiz-progress');
+            if (saved) {
+                progress = { ...progress, ...JSON.parse(saved) };
+                updateProgressDisplay();
+            }
+        }
+
+        function saveProgress() {
+            localStorage.setItem('quiz-progress', JSON.stringify(progress));
+        }
+
+        // Initialisierung
+        document.addEventListener('DOMContentLoaded', async () => {
+            console.log('🎯 Quiz App gestartet');
+            
+            // Progress laden
+            loadProgress();
+            updateProgressDisplay();
+            
+            // UI initialisieren (lokaler Modus)
+            toggleAdaptiveMode(); // Adaptive Modus standardmäßig aktivieren
+            const statusContainer = document.getElementById('backendStatus');
+            const statusText = document.getElementById('statusText');
+            if (statusContainer) statusContainer.className = 'status-indicator status-offline';
+            if (statusText) statusText.textContent = 'Lokaler Modus aktiv';
+            console.log('📡 Backend Status: Offline (lokal)');
+            console.log(`🎛️ Schwierigkeitsmodus: ${isAdaptiveMode ? 'Adaptiv' : 'Manuell'}`);
+            console.log('🎮 Bereit zum Spielen!');
+        });
+
+        // Admin-Panel entfernt (lokaler Modus) > TODO: Später wieder hinzufügen    
+    </script>
+  </body>
+</html>

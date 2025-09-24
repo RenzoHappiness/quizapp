@@ -1,0 +1,1577 @@
+[
+  {
+    "question": "Was ist die Hauptstadt von Deutschland?",
+    "explanation": "Berlin ist seit der Wiedervereinigung 1990 die Hauptstadt Deutschlands.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "deutschland"],
+    "options": [
+      {"id": "a", "text": "Berlin", "isCorrect": true},
+      {"id": "b", "text": "München", "isCorrect": false},
+      {"id": "c", "text": "Hamburg", "isCorrect": false},
+      {"id": "d", "text": "Köln", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer schrieb 'Faust'?",
+    "explanation": "Johann Wolfgang von Goethe ist der Autor des berühmten Dramas 'Faust'.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "literatur",
+    "tags": ["literatur"],
+    "options": [
+      {"id": "a", "text": "Friedrich Schiller", "isCorrect": false},
+      {"id": "b", "text": "Johann Wolfgang von Goethe", "isCorrect": true},
+      {"id": "c", "text": "Heinrich Heine", "isCorrect": false},
+      {"id": "d", "text": "Franz Kafka", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die chemische Formel für Wasser?",
+    "explanation": "Ein Wassermolekül (H₂O) besteht aus zwei Wasserstoffatomen und einem Sauerstoffatom.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "chemie"],
+    "options": [
+      {"id": "a", "text": "H2O", "isCorrect": true},
+      {"id": "b", "text": "CO2", "isCorrect": false},
+      {"id": "c", "text": "O2", "isCorrect": false},
+      {"id": "d", "text": "NaCl", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wofür steht die Abkürzung 'CPU' in der Informatik?",
+    "explanation": "CPU steht für Central Processing Unit, auf Deutsch auch Hauptprozessor genannt.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "hardware"],
+    "options": [
+      {"id": "a", "text": "Central Process Unit", "isCorrect": false},
+      {"id": "b", "text": "Computer Personal Unit", "isCorrect": false},
+      {"id": "c", "text": "Central Processing Unit", "isCorrect": true},
+      {"id": "d", "text": "Central Power Unit", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist das Ergebnis von 8 * 9?",
+    "explanation": "Das kleine Einmaleins: 8 multipliziert mit 9 ergibt 72.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik"],
+    "options": [
+      {"id": "a", "text": "72", "isCorrect": true},
+      {"id": "b", "text": "64", "isCorrect": false},
+      {"id": "c", "text": "81", "isCorrect": false},
+      {"id": "d", "text": "63", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welcher Planet ist als der 'Rote Planet' bekannt?",
+    "explanation": "Der Mars wird wegen seiner rötlichen Oberfläche, die durch Eisenoxid-Staub entsteht, als der Rote Planet bezeichnet.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "astronomie"],
+    "options": [
+      {"id": "a", "text": "Venus", "isCorrect": false},
+      {"id": "b", "text": "Mars", "isCorrect": true},
+      {"id": "c", "text": "Jupiter", "isCorrect": false},
+      {"id": "d", "text": "Saturn", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welche Sprache wird zum Stylen von Webseiten verwendet?",
+    "explanation": "CSS (Cascading Style Sheets) ist die Standardsprache zur Gestaltung der Darstellung von Webseiten.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "webentwicklung"],
+    "options": [
+      {"id": "a", "text": "HTML", "isCorrect": false},
+      {"id": "b", "text": "JavaScript", "isCorrect": false},
+      {"id": "c", "text": "Python", "isCorrect": false},
+      {"id": "d", "text": "CSS", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "In welchem Jahr fiel die Berliner Mauer?",
+    "explanation": "Die Berliner Mauer fiel am 9. November 1989, was den Weg zur deutschen Wiedervereinigung ebnete.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "deutschland"],
+    "options": [
+      {"id": "a", "text": "1989", "isCorrect": true},
+      {"id": "b", "text": "1990", "isCorrect": false},
+      {"id": "c", "text": "1961", "isCorrect": false},
+      {"id": "d", "text": "1985", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die Quadratwurzel von 144?",
+    "explanation": "12 multipliziert mit 12 ergibt 144, also ist 12 die Quadratwurzel.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik"],
+    "options": [
+      {"id": "a", "text": "10", "isCorrect": false},
+      {"id": "b", "text": "14", "isCorrect": false},
+      {"id": "c", "text": "12", "isCorrect": true},
+      {"id": "d", "text": "16", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer malte die Mona Lisa?",
+    "explanation": "Das weltberühmte Porträt der Mona Lisa wurde vom italienischen Renaissance-Künstler Leonardo da Vinci gemalt.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "kunst",
+    "tags": ["kunst", "renaissance"],
+    "options": [
+      {"id": "a", "text": "Vincent van Gogh", "isCorrect": false},
+      {"id": "b", "text": "Pablo Picasso", "isCorrect": false},
+      {"id": "c", "text": "Leonardo da Vinci", "isCorrect": true},
+      {"id": "d", "text": "Michelangelo", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches ist das größte Säugetier der Welt?",
+    "explanation": "Der Blauwal ist nicht nur das größte Säugetier, sondern auch das größte bekannte Tier, das je auf der Erde gelebt hat.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "biologie"],
+    "options": [
+      {"id": "a", "text": "Elefant", "isCorrect": false},
+      {"id": "b", "text": "Blauwal", "isCorrect": true},
+      {"id": "c", "text": "Giraffe", "isCorrect": false},
+      {"id": "d", "text": "Nashorn", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welche Datenstruktur arbeitet nach dem LIFO-Prinzip?",
+    "explanation": "Ein Stack arbeitet nach dem Last-In, First-Out (LIFO) Prinzip. Das zuletzt hinzugefügte Element wird als erstes wieder entfernt.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "datenstrukturen"],
+    "options": [
+      {"id": "a", "text": "Queue (Warteschlange)", "isCorrect": false},
+      {"id": "b", "text": "Array", "isCorrect": false},
+      {"id": "c", "text": "Linked List", "isCorrect": false},
+      {"id": "d", "text": "Stack (Stapelspeicher)", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Was ist die nächste Primzahl nach 17?",
+    "explanation": "Eine Primzahl ist nur durch 1 und sich selbst teilbar. Die nächste Zahl nach 17 mit dieser Eigenschaft ist die 19.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik"],
+    "options": [
+      {"id": "a", "text": "18", "isCorrect": false},
+      {"id": "b", "text": "19", "isCorrect": true},
+      {"id": "c", "text": "20", "isCorrect": false},
+      {"id": "d", "text": "21", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer entwickelte die Relativitätstheorie?",
+    "explanation": "Albert Einstein veröffentlichte die spezielle (1905) und die allgemeine (1915) Relativitätstheorie, die unser Verständnis von Raum und Zeit revolutionierten.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "physik"],
+    "options": [
+      {"id": "a", "text": "Isaac Newton", "isCorrect": false},
+      {"id": "b", "text": "Galileo Galilei", "isCorrect": false},
+      {"id": "c", "text": "Albert Einstein", "isCorrect": true},
+      {"id": "d", "text": "Nikola Tesla", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welcher Ozean ist der größte der Welt?",
+    "explanation": "Der Pazifische Ozean ist der größte und tiefste Ozean der Erde.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie"],
+    "options": [
+      {"id": "a", "text": "Atlantischer Ozean", "isCorrect": false},
+      {"id": "b", "text": "Indischer Ozean", "isCorrect": false},
+      {"id": "c", "text": "Pazifischer Ozean", "isCorrect": true},
+      {"id": "d", "text": "Arktischer Ozean", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was misst ein Geigerzähler?",
+    "explanation": "Ein Geigerzähler ist ein Messgerät zum Nachweis ionisierender Strahlung, also Radioaktivität.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "physik"],
+    "options": [
+      {"id": "a", "text": "Luftdruck", "isCorrect": false},
+      {"id": "b", "text": "Radioaktive Strahlung", "isCorrect": true},
+      {"id": "c", "text": "Windgeschwindigkeit", "isCorrect": false},
+      {"id": "d", "text": "Luftfeuchtigkeit", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches Land hat die meisten Zeitzonen?",
+    "explanation": "Durch seine Überseegebiete hat Frankreich die meisten Zeitzonen (12) weltweit.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "rekorde"],
+    "options": [
+      {"id": "a", "text": "Russland", "isCorrect": false},
+      {"id": "b", "text": "USA", "isCorrect": false},
+      {"id": "c", "text": "Kanada", "isCorrect": false},
+      {"id": "d", "text": "Frankreich", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Was bedeutet 'C' in der Formel E=mc²?",
+    "explanation": "In Einsteins berühmter Formel steht 'c' für die Lichtgeschwindigkeit im Vakuum.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "physik"],
+    "options": [
+      {"id": "a", "text": "Energie", "isCorrect": false},
+      {"id": "b", "text": "Masse", "isCorrect": false},
+      {"id": "c", "text": "Lichtgeschwindigkeit", "isCorrect": true},
+      {"id": "d", "text": "Konstante", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer hat die 'Kleine Nachtmusik' komponiert?",
+    "explanation": "Die Serenade Nr. 13 für Streicher in G-Dur, bekannt als 'Eine kleine Nachtmusik', wurde von Wolfgang Amadeus Mozart komponiert.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "kunst",
+    "tags": ["kunst", "musik", "klassik"],
+    "options": [
+      {"id": "a", "text": "Bach", "isCorrect": false},
+      {"id": "b", "text": "Beethoven", "isCorrect": false},
+      {"id": "c", "text": "Mozart", "isCorrect": true},
+      {"id": "d", "text": "Vivaldi", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wofür steht 'HTTP'?",
+    "explanation": "HTTP ist das Protokoll zur Übertragung von Daten auf der Anwendungsschicht, insbesondere für Webseiten.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "netzwerk"],
+    "options": [
+      {"id": "a", "text": "HyperText Transfer Protocol", "isCorrect": true},
+      {"id": "b", "text": "HighText Transfer Protocol", "isCorrect": false},
+      {"id": "c", "text": "HyperText Transmission Protocol", "isCorrect": false},
+      {"id": "d", "text": "HyperText Transfer Product", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist Pi (π) gerundet auf zwei Nachkommastellen?",
+    "explanation": "Die Kreiszahl Pi (π) beginnt mit 3,14159... und wird üblicherweise auf 3,14 gerundet.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik"],
+    "options": [
+      {"id": "a", "text": "3.12", "isCorrect": false},
+      {"id": "b", "text": "3.14", "isCorrect": true},
+      {"id": "c", "text": "3.16", "isCorrect": false},
+      {"id": "d", "text": "3.18", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches ist das einzige Säugetier, das fliegen kann?",
+    "explanation": "Fledermäuse sind die einzigen Säugetiere, die zum aktiven Flug fähig sind.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "biologie"],
+    "options": [
+      {"id": "a", "text": "Flughörnchen", "isCorrect": false},
+      {"id": "b", "text": "Fledermaus", "isCorrect": true},
+      {"id": "c", "text": "Flugfuchs", "isCorrect": false},
+      {"id": "d", "text": "Zuckergleiter", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "In welchem Jahr begann der Erste Weltkrieg?",
+    "explanation": "Der Erste Weltkrieg begann im Juli 1914 nach dem Attentat von Sarajevo.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "weltkrieg"],
+    "options": [
+      {"id": "a", "text": "1905", "isCorrect": false},
+      {"id": "b", "text": "1914", "isCorrect": true},
+      {"id": "c", "text": "1923", "isCorrect": false},
+      {"id": "d", "text": "1939", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welcher Algorithmus wird oft für das Sortieren von Daten verwendet?",
+    "explanation": "Quicksort ist ein populärer und effizienter Sortieralgorithmus, der nach dem 'Teile und Herrsche'-Prinzip arbeitet.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "algorithmen"],
+    "options": [
+      {"id": "a", "text": "Dijkstra", "isCorrect": false},
+      {"id": "b", "text": "Quicksort", "isCorrect": true},
+      {"id": "c", "text": "A*", "isCorrect": false},
+      {"id": "d", "text": "Breadth-First Search", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer schrieb 'Romeo und Julia'?",
+    "explanation": "Diese berühmte Tragödie wurde vom englischen Dramatiker William Shakespeare geschrieben.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "literatur",
+    "tags": ["literatur"],
+    "options": [
+      {"id": "a", "text": "Charles Dickens", "isCorrect": false},
+      {"id": "b", "text": "William Shakespeare", "isCorrect": true},
+      {"id": "c", "text": "Jane Austen", "isCorrect": false},
+      {"id": "d", "text": "Mark Twain", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die Hauptstadt von Japan?",
+    "explanation": "Tokio ist seit 1868 die Hauptstadt und größte Stadt Japans.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "japan"],
+    "options": [
+      {"id": "a", "text": "Kyoto", "isCorrect": false},
+      {"id": "b", "text": "Osaka", "isCorrect": false},
+      {"id": "c", "text": "Tokio", "isCorrect": true},
+      {"id": "d", "text": "Hiroshima", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches Element hat das chemische Symbol 'Fe'?",
+    "explanation": "'Fe' leitet sich vom lateinischen Wort 'Ferrum' ab und steht für Eisen.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "chemie"],
+    "options": [
+      {"id": "a", "text": "Gold", "isCorrect": false},
+      {"id": "b", "text": "Silber", "isCorrect": false},
+      {"id": "c", "text": "Eisen", "isCorrect": true},
+      {"id": "d", "text": "Kupfer", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist ein 'Integer' in der Programmierung?",
+    "explanation": "Ein Integer ist ein Datentyp, der ganze Zahlen ohne Nachkommastellen darstellt.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "programmierung"],
+    "options": [
+      {"id": "a", "text": "Eine Gleitkommazahl", "isCorrect": false},
+      {"id": "b", "text": "Eine Zeichenkette", "isCorrect": false},
+      {"id": "c", "text": "Ein Wahrheitswert", "isCorrect": false},
+      {"id": "d", "text": "Eine Ganzzahl", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Wie viele Planeten hat unser Sonnensystem?",
+    "explanation": "Unser Sonnensystem hat acht Planeten: Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus und Neptun. Pluto wird als Zwergplanet klassifiziert.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "astronomie"],
+    "options": [
+      {"id": "a", "text": "7", "isCorrect": false},
+      {"id": "b", "text": "8", "isCorrect": true},
+      {"id": "c", "text": "9", "isCorrect": false},
+      {"id": "d", "text": "10", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welcher Künstler schnitt sich einen Teil seines eigenen Ohres ab?",
+    "explanation": "Vincent van Gogh schnitt sich 1888 nach einem Streit mit seinem Freund Paul Gauguin einen Teil seines linken Ohres ab.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "kunst",
+    "tags": ["kunst"],
+    "options": [
+      {"id": "a", "text": "Pablo Picasso", "isCorrect": false},
+      {"id": "b", "text": "Salvador Dalí", "isCorrect": false},
+      {"id": "c", "text": "Claude Monet", "isCorrect": false},
+      {"id": "d", "text": "Vincent van Gogh", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Was ist die Lösung für x in der Gleichung 2x + 5 = 15?",
+    "explanation": "Zieht man 5 von beiden Seiten ab (2x = 10) und teilt dann durch 2, erhält man x = 5.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik", "algebra"],
+    "options": [
+      {"id": "a", "text": "x = 5", "isCorrect": true},
+      {"id": "b", "text": "x = 10", "isCorrect": false},
+      {"id": "c", "text": "x = 7.5", "isCorrect": false},
+      {"id": "d", "text": "x = 2.5", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wofür steht die Abkürzung 'SQL'?",
+    "explanation": "SQL steht für Structured Query Language und ist die Standardsprache zur Kommunikation mit relationalen Datenbanken.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "datenbanken"],
+    "options": [
+      {"id": "a", "text": "Structured Question Language", "isCorrect": false},
+      {"id": "b", "text": "Simple Query Language", "isCorrect": false},
+      {"id": "c", "text": "Structured Query Language", "isCorrect": true},
+      {"id": "d", "text": "Standard Query Logic", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer war der erste Mensch auf dem Mond?",
+    "explanation": "Neil Armstrong betrat am 21. Juli 1969 als erster Mensch den Mond.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "raumfahrt"],
+    "options": [
+      {"id": "a", "text": "Buzz Aldrin", "isCorrect": false},
+      {"id": "b", "text": "Yuri Gagarin", "isCorrect": false},
+      {"id": "c", "text": "Neil Armstrong", "isCorrect": true},
+      {"id": "d", "text": "Michael Collins", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches Gas benötigen Pflanzen für die Photosynthese?",
+    "explanation": "Pflanzen wandeln Kohlendioxid (CO2) und Licht in Energie (Glukose) und Sauerstoff um.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "biologie"],
+    "options": [
+      {"id": "a", "text": "Sauerstoff", "isCorrect": false},
+      {"id": "b", "text": "Stickstoff", "isCorrect": false},
+      {"id": "c", "text": "Kohlendioxid", "isCorrect": true},
+      {"id": "d", "text": "Wasserstoff", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "In welcher Stadt stehen die Pyramiden von Gizeh?",
+    "explanation": "Die berühmten Pyramiden liegen am Rande von Kairo, der Hauptstadt Ägyptens.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "ägypten"],
+    "options": [
+      {"id": "a", "text": "Kairo", "isCorrect": true},
+      {"id": "b", "text": "Luxor", "isCorrect": false},
+      {"id": "c", "text": "Alexandria", "isCorrect": false},
+      {"id": "d", "text": "Gizeh", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die 'Fibonacci-Folge'?",
+    "explanation": "Die Fibonacci-Folge beginnt mit 0 und 1, und jede nachfolgende Zahl ist die Summe ihrer beiden Vorgänger (0, 1, 1, 2, 3, 5, 8...).",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik"],
+    "options": [
+      {"id": "a", "text": "Eine Folge von Primzahlen", "isCorrect": false},
+      {"id": "b", "text": "Eine Folge, bei der jede Zahl die Summe der beiden vorherigen ist", "isCorrect": true},
+      {"id": "c", "text": "Eine Folge von Quadratzahlen", "isCorrect": false},
+      {"id": "d", "text": "Eine geometrische Folge", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer schrieb '1984'?",
+    "explanation": "Der dystopische Roman '1984' wurde von George Orwell geschrieben und 1949 veröffentlicht.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "literatur",
+    "tags": ["literatur"],
+    "options": [
+      {"id": "a", "text": "Aldous Huxley", "isCorrect": false},
+      {"id": "b", "text": "George Orwell", "isCorrect": true},
+      {"id": "c", "text": "Ray Bradbury", "isCorrect": false},
+      {"id": "d", "text": "Philip K. Dick", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wofür steht DNS in der Biologie?",
+    "explanation": "DNS (oder DNA im Englischen) ist ein Makromolekül, das die genetischen Anweisungen für alle bekannten Lebewesen und viele Viren trägt.",
+    "difficulty": "very-hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "biologie"],
+    "options": [
+      {"id": "a", "text": "Desoxyribonukleinsäure", "isCorrect": true},
+      {"id": "b", "text": "Dionukleinsäure", "isCorrect": false},
+      {"id": "c", "text": "Deoxyribonukleinsäure", "isCorrect": false},
+      {"id": "d", "text": "Didexonukleinsäure", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welcher Kontinent ist der trockenste?",
+    "explanation": "Die Antarktis gilt als die größte Wüste der Welt, da sie extrem geringe Niederschlagsmengen aufweist.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "rekorde"],
+    "options": [
+      {"id": "a", "text": "Afrika", "isCorrect": false},
+      {"id": "b", "text": "Australien", "isCorrect": false},
+      {"id": "c", "text": "Südamerika", "isCorrect": false},
+      {"id": "d", "text": "Antarktis", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Was ist die Hauptfunktion einer 'Firewall'?",
+    "explanation": "Eine Firewall schützt ein Netzwerk, indem sie den ein- und ausgehenden Verkehr nach bestimmten Sicherheitsregeln kontrolliert.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "sicherheit"],
+    "options": [
+      {"id": "a", "text": "Viren scannen", "isCorrect": false},
+      {"id": "b", "text": "Daten komprimieren", "isCorrect": false},
+      {"id": "c", "text": "Netzwerkverkehr überwachen und filtern", "isCorrect": true},
+      {"id": "d", "text": "Passwörter speichern", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wie viele Herzen hat ein Oktopus?",
+    "explanation": "Ein Oktopus hat drei Herzen: Zwei pumpen Blut durch die Kiemen, und das dritte pumpt es in den Rest des Körpers.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "biologie"],
+    "options": [
+      {"id": "a", "text": "Eins", "isCorrect": false},
+      {"id": "b", "text": "Zwei", "isCorrect": false},
+      {"id": "c", "text": "Drei", "isCorrect": true},
+      {"id": "d", "text": "Vier", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer gilt als 'Vater des Computers'?",
+    "explanation": "Charles Babbage entwarf im 19. Jahrhundert die erste mechanische Rechenmaschine, die als Vorläufer des modernen Computers gilt.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "informatik"],
+    "options": [
+      {"id": "a", "text": "Alan Turing", "isCorrect": false},
+      {"id": "b", "text": "Charles Babbage", "isCorrect": true},
+      {"id": "c", "text": "Bill Gates", "isCorrect": false},
+      {"id": "d", "text": "Steve Jobs", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist der Satz des Pythagoras?",
+    "explanation": "In einem rechtwinkligen Dreieck ist die Summe der Quadrate der beiden Katheten (a und b) gleich dem Quadrat der Hypotenuse (c).",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik", "geometrie"],
+    "options": [
+      {"id": "a", "text": "a² + b² = c²", "isCorrect": true},
+      {"id": "b", "text": "a + b = c", "isCorrect": false},
+      {"id": "c", "text": "E = mc²", "isCorrect": false},
+      {"id": "d", "text": "F = ma", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Aus welchem Land stammt die Pasta?",
+    "explanation": "Obwohl Nudeln in vielen Kulturen vorkommen, ist die moderne Pasta, wie wir sie kennen, untrennbar mit Italien verbunden.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "essen"],
+    "options": [
+      {"id": "a", "text": "Griechenland", "isCorrect": false},
+      {"id": "b", "text": "Italien", "isCorrect": true},
+      {"id": "c", "text": "China", "isCorrect": false},
+      {"id": "d", "text": "Ägypten", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist ein 'Array' in den meisten Programmiersprachen?",
+    "explanation": "Ein Array ist eine Datenstruktur, die eine feste Anzahl von Elementen speichert, auf die über einen Index zugegriffen wird.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "programmierung"],
+    "options": [
+      {"id": "a", "text": "Eine einzelne Variable", "isCorrect": false},
+      {"id": "b", "text": "Eine Funktion", "isCorrect": false},
+      {"id": "c", "text": "Eine Sammlung von Elementen des gleichen Typs", "isCorrect": true},
+      {"id": "d", "text": "Ein Kommentar im Code", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die binäre Darstellung der Dezimalzahl 10?",
+    "explanation": "Im Binärsystem entspricht 10 der Summe von 8 (2³) und 2 (2¹), also 1010.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik"],
+    "options": [
+      {"id": "a", "text": "1010", "isCorrect": true},
+      {"id": "b", "text": "1100", "isCorrect": false},
+      {"id": "c", "text": "1001", "isCorrect": false},
+      {"id": "d", "text": "0110", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches Meer liegt zwischen Europa und Afrika?",
+    "explanation": "Das Mittelmeer trennt die beiden Kontinente Europa und Afrika.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie"],
+    "options": [
+      {"id": "a", "text": "Rotes Meer", "isCorrect": false},
+      {"id": "b", "text": "Schwarzes Meer", "isCorrect": false},
+      {"id": "c", "text": "Mittelmeer", "isCorrect": true},
+      {"id": "d", "text": "Kaspisches Meer", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer schrieb das Buch 'Der Herr der Ringe'?",
+    "explanation": "John Ronald Reuel Tolkien ist der Autor dieses weltberühmten Fantasy-Epos.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "literatur",
+    "tags": ["literatur", "fantasy"],
+    "options": [
+      {"id": "a", "text": "J.K. Rowling", "isCorrect": false},
+      {"id": "b", "text": "George R.R. Martin", "isCorrect": false},
+      {"id": "c", "text": "C.S. Lewis", "isCorrect": false},
+      {"id": "d", "text": "J.R.R. Tolkien", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Was ist die kleinste positive ganze Zahl?",
+    "explanation": "Die 1 ist die kleinste natürliche Zahl, die größer als Null ist.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik"],
+    "options": [
+      {"id": "a", "text": "0", "isCorrect": false},
+      {"id": "b", "text": "1", "isCorrect": true},
+      {"id": "c", "text": "-1", "isCorrect": false},
+      {"id": "d", "text": "2", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wodurch wird die Schwerkraft hauptsächlich verursacht?",
+    "explanation": "Masse ist die Eigenschaft von Materie, die das Gravitationsfeld erzeugt. Je mehr Masse, desto stärker die Anziehungskraft.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "physik"],
+    "options": [
+      {"id": "a", "text": "Masse", "isCorrect": true},
+      {"id": "b", "text": "Geschwindigkeit", "isCorrect": false},
+      {"id": "c", "text": "Magnetismus", "isCorrect": false},
+      {"id": "d", "text": "Dichte", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "In welchem Land befindet sich der Taj Mahal?",
+    "explanation": "Der Taj Mahal ist ein berühmtes Mausoleum in der Stadt Agra in Indien.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "indien", "architektur"],
+    "options": [
+      {"id": "a", "text": "Pakistan", "isCorrect": false},
+      {"id": "b", "text": "Indien", "isCorrect": true},
+      {"id": "c", "text": "Bangladesch", "isCorrect": false},
+      {"id": "d", "text": "Nepal", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches Ereignis löste den Zweiten Weltkrieg in Europa aus?",
+    "explanation": "Der deutsche Überfall auf Polen am 1. September 1939 gilt als Beginn des Zweiten Weltkriegs in Europa.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "weltkrieg"],
+    "options": [
+      {"id": "a", "text": "Der Angriff auf Pearl Harbor", "isCorrect": false},
+      {"id": "b", "text": "Der Überfall auf Polen", "isCorrect": true},
+      {"id": "c", "text": "Die Machtergreifung Hitlers", "isCorrect": false},
+      {"id": "d", "text": "Der Spanische Bürgerkrieg", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wie nennt man den Prozess, bei dem eine Raupe zum Schmetterling wird?",
+    "explanation": "Die Metamorphose ist die Umwandlung der Larvenform (Raupe) in die erwachsene Form (Schmetterling).",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "biologie"],
+    "options": [
+      {"id": "a", "text": "Metamorphose", "isCorrect": true},
+      {"id": "b", "text": "Evolution", "isCorrect": false},
+      {"id": "c", "text": "Mitose", "isCorrect": false},
+      {"id": "d", "text": "Photosynthese", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist ein 'else'-Statement in der Programmierung?",
+    "explanation": "In einer if-else-Struktur wird der 'else'-Block ausgeführt, falls die Bedingung im 'if'-Teil nicht zutrifft.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "programmierung"],
+    "options": [
+      {"id": "a", "text": "Ein Beginn einer Schleife", "isCorrect": false},
+      {"id": "b", "text": "Eine Fehlerbehandlung", "isCorrect": false},
+      {"id": "c", "text": "Ein alternativer Code-Block, wenn eine 'if'-Bedingung falsch ist", "isCorrect": true},
+      {"id": "d", "text": "Eine Funktionsdeklaration", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer ist der griechische Gott des Meeres?",
+    "explanation": "Poseidon ist in der griechischen Mythologie der Gott des Meeres, der Bruder von Zeus und Hades.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "mythologie"],
+    "options": [
+      {"id": "a", "text": "Zeus", "isCorrect": false},
+      {"id": "b", "text": "Hades", "isCorrect": false},
+      {"id": "c", "text": "Poseidon", "isCorrect": true},
+      {"id": "d", "text": "Apollo", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welche Farbe hat eine 'Black Box' in einem Flugzeug tatsächlich?",
+    "explanation": "Flugschreiber sind leuchtend orange, damit sie nach einem Absturz leichter in den Trümmern gefunden werden können.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "allgemeinwissen",
+    "tags": ["allgemeinwissen", "technik"],
+    "options": [
+      {"id": "a", "text": "Schwarz", "isCorrect": false},
+      {"id": "b", "text": "Grau", "isCorrect": false},
+      {"id": "c", "text": "Orange", "isCorrect": true},
+      {"id": "d", "text": "Weiß", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welcher Winkel entspricht einem rechten Winkel?",
+    "explanation": "Ein rechter Winkel misst exakt 90 Grad.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik", "geometrie"],
+    "options": [
+      {"id": "a", "text": "45 Grad", "isCorrect": false},
+      {"id": "b", "text": "90 Grad", "isCorrect": true},
+      {"id": "c", "text": "180 Grad", "isCorrect": false},
+      {"id": "d", "text": "360 Grad", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die Oortsche Wolke?",
+    "explanation": "Die Oortsche Wolke ist eine hypothetische, riesige kugelförmige Ansammlung von Kometen, die unser Sonnensystem umgibt.",
+    "difficulty": "very-hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "astronomie"],
+    "options": [
+      {"id": "a", "text": "Ein Asteroidengürtel", "isCorrect": false},
+      {"id": "b", "text": "Eine theoretische Wolke aus Kometen am Rande des Sonnensystems", "isCorrect": true},
+      {"id": "c", "text": "Ein Gasnebel in der Milchstraße", "isCorrect": false},
+      {"id": "d", "text": "Ein Vulkantyp auf dem Mars", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer malte das berühmte Deckengemälde der Sixtinischen Kapelle?",
+    "explanation": "Michelangelo verbrachte vier Jahre damit, die Decke der Sixtinischen Kapelle im Vatikan zu bemalen.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "kunst",
+    "tags": ["kunst", "renaissance"],
+    "options": [
+      {"id": "a", "text": "Leonardo da Vinci", "isCorrect": false},
+      {"id": "b", "text": "Raffael", "isCorrect": false},
+      {"id": "c", "text": "Donatello", "isCorrect": false},
+      {"id": "d", "text": "Michelangelo", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Welche Programmiersprache wurde von Google entwickelt?",
+    "explanation": "Go (oder Golang) ist eine kompilierte Programmiersprache, die 2009 von Google-Ingenieuren entworfen wurde.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "programmierung"],
+    "options": [
+      {"id": "a", "text": "Java", "isCorrect": false},
+      {"id": "b", "text": "Swift", "isCorrect": false},
+      {"id": "c", "text": "Go", "isCorrect": true},
+      {"id": "d", "text": "C#", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wie heißt der längste Fluss der Welt?",
+    "explanation": "Der Nil in Afrika gilt traditionell als der längste Fluss der Erde, obwohl es Debatten über die genaue Länge des Amazonas gibt.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "rekorde"],
+    "options": [
+      {"id": "a", "text": "Nil", "isCorrect": true},
+      {"id": "b", "text": "Amazonas", "isCorrect": false},
+      {"id": "c", "text": "Jangtsekiang", "isCorrect": false},
+      {"id": "d", "text": "Mississippi", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die Hauptstadt von Australien?",
+    "explanation": "Obwohl Sydney und Melbourne größer sind, ist Canberra die planmäßig erbaute Hauptstadt Australiens.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "australien"],
+    "options": [
+      {"id": "a", "text": "Sydney", "isCorrect": false},
+      {"id": "b", "text": "Melbourne", "isCorrect": false},
+      {"id": "c", "text": "Canberra", "isCorrect": true},
+      {"id": "d", "text": "Perth", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welcher römische Feldherr eroberte Gallien?",
+    "explanation": "Julius Cäsar führte zwischen 58 und 50 v. Chr. den Gallischen Krieg und unterwarf die Region.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "rom"],
+    "options": [
+      {"id": "a", "text": "Augustus", "isCorrect": false},
+      {"id": "b", "text": "Nero", "isCorrect": false},
+      {"id": "c", "text": "Julius Cäsar", "isCorrect": true},
+      {"id": "d", "text": "Mark Aurel", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist Photosmog?",
+    "explanation": "Photosmog, auch Sommersmog genannt, entsteht, wenn Sonnenlicht mit Stickoxiden und flüchtigen organischen Verbindungen reagiert.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "umwelt"],
+    "options": [
+      {"id": "a", "text": "Nebel am Morgen", "isCorrect": false},
+      {"id": "b", "text": "Eine Art der Wasserverschmutzung", "isCorrect": false},
+      {"id": "c", "text": "Luftverschmutzung durch Sonneneinstrahlung auf Abgase", "isCorrect": true},
+      {"id": "d", "text": "Ein optisches Phänomen", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches ist das härteste bekannte natürliche Material?",
+    "explanation": "Diamant, eine Modifikation des Kohlenstoffs, hat auf der Mohs-Skala die höchste Härte von 10.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "chemie"],
+    "options": [
+      {"id": "a", "text": "Stahl", "isCorrect": false},
+      {"id": "b", "text": "Quarz", "isCorrect": false},
+      {"id": "c", "text": "Diamant", "isCorrect": true},
+      {"id": "d", "text": "Titan", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was bedeutet der Begriff 'rekursiv' in der Informatik?",
+    "explanation": "Rekursion ist eine Methode, bei der eine Funktion sich selbst aufruft, um ein Problem in kleinere, gleichartige Teilprobleme zu zerlegen.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "programmierung", "algorithmen"],
+    "options": [
+      {"id": "a", "text": "Eine Funktion, die sich selbst aufruft", "isCorrect": true},
+      {"id": "b", "text": "Code, der sehr schnell läuft", "isCorrect": false},
+      {"id": "c", "text": "Eine Endlosschleife", "isCorrect": false},
+      {"id": "d", "text": "Ein Datentyp für Text", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer schrieb 'Die Abenteuer des Tom Sawyer'?",
+    "explanation": "Der amerikanische Schriftsteller Mark Twain (Samuel Clemens) ist der Autor dieses Klassikers.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "literatur",
+    "tags": ["literatur"],
+    "options": [
+      {"id": "a", "text": "Herman Melville", "isCorrect": false},
+      {"id": "b", "text": "Mark Twain", "isCorrect": true},
+      {"id": "c", "text": "Jack London", "isCorrect": false},
+      {"id": "d", "text": "Jules Verne", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die 'Seidenstraße'?",
+    "explanation": "Die Seidenstraße war ein Netzwerk von Karawanenstraßen, das den Mittelmeerraum über Zentralasien mit Ostasien verband.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "handel"],
+    "options": [
+      {"id": "a", "text": "Eine berühmte Einkaufsstraße in China", "isCorrect": false},
+      {"id": "b", "text": "Ein alter Handelsweg zwischen Asien und Europa", "isCorrect": true},
+      {"id": "c", "text": "Ein Roman von Marco Polo", "isCorrect": false},
+      {"id": "d", "text": "Eine Art von Seidengewebe", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wie viele Beine hat eine Spinne?",
+    "explanation": "Spinnen gehören zu den Spinnentieren und haben charakteristischerweise acht Beine.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "biologie"],
+    "options": [
+      {"id": "a", "text": "Sechs", "isCorrect": false},
+      {"id": "b", "text": "Acht", "isCorrect": true},
+      {"id": "c", "text": "Zehn", "isCorrect": false},
+      {"id": "d", "text": "Zwölf", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die 'Git'-Software?",
+    "explanation": "Git ist ein System zur Versionsverwaltung von Dateien, das häufig in der Softwareentwicklung verwendet wird, um Änderungen nachzuverfolgen.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "softwareentwicklung"],
+    "options": [
+      {"id": "a", "text": "Ein Texteditor", "isCorrect": false},
+      {"id": "b", "text": "Ein Betriebssystem", "isCorrect": false},
+      {"id": "c", "text": "Eine verteilte Versionskontrolle", "isCorrect": true},
+      {"id": "d", "text": "Ein Grafikprogramm", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "In welcher Einheit wird der elektrische Widerstand gemessen?",
+    "explanation": "Die SI-Einheit des elektrischen Widerstands ist das Ohm, benannt nach dem deutschen Physiker Georg Simon Ohm.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "physik"],
+    "options": [
+      {"id": "a", "text": "Volt", "isCorrect": false},
+      {"id": "b", "text": "Ampere", "isCorrect": false},
+      {"id": "c", "text": "Watt", "isCorrect": false},
+      {"id": "d", "text": "Ohm", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Welches Land ist sowohl in Europa als auch in Asien?",
+    "explanation": "Die Türkei liegt auf zwei Kontinenten. Der größte Teil liegt in Asien (Anatolien), ein kleinerer Teil in Europa (Thrakien).",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "türkei"],
+    "options": [
+      {"id": "a", "text": "Ägypten", "isCorrect": false},
+      {"id": "b", "text": "Türkei", "isCorrect": true},
+      {"id": "c", "text": "Griechenland", "isCorrect": false},
+      {"id": "d", "text": "Iran", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist der Hauptbestandteil von Glas?",
+    "explanation": "Glas wird hauptsächlich durch das Schmelzen von Quarzsand (Siliziumdioxid) hergestellt.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "allgemeinwissen",
+    "tags": ["allgemeinwissen", "chemie"],
+    "options": [
+      {"id": "a", "text": "Kalk", "isCorrect": false},
+      {"id": "b", "text": "Quarzsand", "isCorrect": true},
+      {"id": "c", "text": "Plastik", "isCorrect": false},
+      {"id": "d", "text": "Metall", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was beschreibt das Mooresche Gesetz?",
+    "explanation": "Das Mooresche Gesetz besagt, dass sich die Komplexität integrierter Schaltkreise etwa alle 18-24 Monate verdoppelt.",
+    "difficulty": "very-hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "hardware"],
+    "options": [
+      {"id": "a", "text": "Die Grenzen der künstlichen Intelligenz", "isCorrect": false},
+      {"id": "b", "text": "Die Geschwindigkeit der Internetverbindung", "isCorrect": false},
+      {"id": "c", "text": "Die Verdopplung der Transistoren auf einem Chip alle zwei Jahre", "isCorrect": true},
+      {"id": "d", "text": "Die Abnahme der Batterielebensdauer", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer war Christoph Kolumbus?",
+    "explanation": "Kolumbus überquerte 1492 den Atlantik und leitete damit die dauerhafte europäische Kolonisierung Amerikas ein.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "entdecker"],
+    "options": [
+      {"id": "a", "text": "Ein portugiesischer Prinz", "isCorrect": false},
+      {"id": "b", "text": "Ein englischer Pirat", "isCorrect": false},
+      {"id": "c", "text": "Ein italienischer Seefahrer in spanischen Diensten", "isCorrect": true},
+      {"id": "d", "text": "Ein Wikinger-Anführer", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die chemische Formel für Kochsalz?",
+    "explanation": "Kochsalz ist Natriumchlorid, eine Ionenverbindung aus Natrium (Na) und Chlor (Cl).",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "chemie"],
+    "options": [
+      {"id": "a", "text": "H2O", "isCorrect": false},
+      {"id": "b", "text": "C6H12O6", "isCorrect": false},
+      {"id": "c", "text": "NaCl", "isCorrect": true},
+      {"id": "d", "text": "HCl", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches Videospiel-Franchise dreht sich um den Klempner Mario?",
+    "explanation": "Super Mario ist eine der bekanntesten Videospielreihen von Nintendo.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "allgemeinwissen",
+    "tags": ["allgemeinwissen", "videospiele"],
+    "options": [
+      {"id": "a", "text": "Sonic the Hedgehog", "isCorrect": false},
+      {"id": "b", "text": "The Legend of Zelda", "isCorrect": false},
+      {"id": "c", "text": "Super Mario", "isCorrect": true},
+      {"id": "d", "text": "Pac-Man", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist der Unterschied zwischen '==' und '===' in JavaScript?",
+    "explanation": "Der '=='-Operator führt eine Typumwandlung durch, während der '==='-Operator sowohl den Wert als auch den Datentyp strikt vergleicht.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "programmierung", "javascript"],
+    "options": [
+      {"id": "a", "text": "Keiner, sie sind identisch", "isCorrect": false},
+      {"id": "b", "text": "'===' ist schneller", "isCorrect": false},
+      {"id": "c", "text": "'===' prüft auch den Datentyp", "isCorrect": true},
+      {"id": "d", "text": "'==' prüft den Datentyp", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+    "explanation": "Das menschliche Skelett besteht aus rund 206 Knochen. Babys haben mehr, da einige Knochen später zusammenwachsen.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "biologie"],
+    "options": [
+      {"id": "a", "text": "152", "isCorrect": false},
+      {"id": "b", "text": "206", "isCorrect": true},
+      {"id": "c", "text": "270", "isCorrect": false},
+      {"id": "d", "text": "301", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches Bauwerk ist auf der US-amerikanischen 1-Dollar-Note abgebildet?",
+    "explanation": "Auf der Rückseite der 1-Dollar-Note befindet sich das Große Siegel der Vereinigten Staaten mit einer Pyramide.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "allgemeinwissen",
+    "tags": ["allgemeinwissen", "usa"],
+    "options": [
+      {"id": "a", "text": "Das Weiße Haus", "isCorrect": false},
+      {"id": "b", "text": "Die Freiheitsstatue", "isCorrect": false},
+      {"id": "c", "text": "Die unvollendete Pyramide", "isCorrect": true},
+      {"id": "d", "text": "Das Kapitol", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer war der erste Bundeskanzler der Bundesrepublik Deutschland?",
+    "explanation": "Konrad Adenauer (CDU) war von 1949 bis 1963 der erste Bundeskanzler.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "deutschland"],
+    "options": [
+      {"id": "a", "text": "Helmut Kohl", "isCorrect": false},
+      {"id": "b", "text": "Willy Brandt", "isCorrect": false},
+      {"id": "c", "text": "Ludwig Erhard", "isCorrect": false},
+      {"id": "d", "text": "Konrad Adenauer", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Was ist ein 'Boolean' in der Informatik?",
+    "explanation": "Ein Boolean (benannt nach George Boole) kann nur zwei Zustände annehmen: wahr (true) oder falsch (false).",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "programmierung"],
+    "options": [
+      {"id": "a", "text": "Ein Datentyp mit den Werten 'wahr' oder 'falsch'", "isCorrect": true},
+      {"id": "b", "text": "Ein Zähler in einer Schleife", "isCorrect": false},
+      {"id": "c", "text": "Ein Textfeld", "isCorrect": false},
+      {"id": "d", "text": "Eine Zahl", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "In welchem Land liegt der Berg Kilimandscharo?",
+    "explanation": "Der Kilimandscharo, das höchste Bergmassiv Afrikas, befindet sich im Nordosten von Tansania.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "afrika"],
+    "options": [
+      {"id": "a", "text": "Kenia", "isCorrect": false},
+      {"id": "b", "text": "Südafrika", "isCorrect": false},
+      {"id": "c", "text": "Äthiopien", "isCorrect": false},
+      {"id": "d", "text": "Tansania", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Welches Instrument spielte Sherlock Holmes?",
+    "explanation": "In den Geschichten von Arthur Conan Doyle ist Sherlock Holmes ein talentierter Violinist.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "literatur",
+    "tags": ["literatur"],
+    "options": [
+      {"id": "a", "text": "Klavier", "isCorrect": false},
+      {"id": "b", "text": "Violine", "isCorrect": true},
+      {"id": "c", "text": "Cello", "isCorrect": false},
+      {"id": "d", "text": "Flöte", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die Summe der Innenwinkel in einem Dreieck?",
+    "explanation": "Die Winkelsumme in jedem Dreieck beträgt immer exakt 180 Grad.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik", "geometrie"],
+    "options": [
+      {"id": "a", "text": "90 Grad", "isCorrect": false},
+      {"id": "b", "text": "180 Grad", "isCorrect": true},
+      {"id": "c", "text": "270 Grad", "isCorrect": false},
+      {"id": "d", "text": "360 Grad", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welche Stadt ist als 'die ewige Stadt' bekannt?",
+    "explanation": "Rom wird aufgrund seiner langen und bedeutenden Geschichte oft als die 'ewige Stadt' bezeichnet.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "rom"],
+    "options": [
+      {"id": "a", "text": "Athen", "isCorrect": false},
+      {"id": "b", "text": "Jerusalem", "isCorrect": false},
+      {"id": "c", "text": "Rom", "isCorrect": true},
+      {"id": "d", "text": "Konstantinopel", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die Funktion von Mitochondrien in einer Zelle?",
+    "explanation": "Mitochondrien sind für die Zellatmung und die Produktion von Adenosintriphosphat (ATP), dem Energieträger der Zelle, verantwortlich.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "biologie"],
+    "options": [
+      {"id": "a", "text": "Sie speichern Erbinformation", "isCorrect": false},
+      {"id": "b", "text": "Sie sind die 'Kraftwerke' der Zelle", "isCorrect": true},
+      {"id": "c", "text": "Sie steuern die Zellteilung", "isCorrect": false},
+      {"id": "d", "text": "Sie bauen Abfallstoffe ab", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wie nennt man die kleinste Einheit eines digitalen Bildes?",
+    "explanation": "Ein Pixel (Kunstwort aus 'picture' und 'element') ist der kleinste Baustein einer digitalen Rastergrafik.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "grafik"],
+    "options": [
+      {"id": "a", "text": "Punkt", "isCorrect": false},
+      {"id": "b", "text": "Pixel", "isCorrect": true},
+      {"id": "c", "text": "Byte", "isCorrect": false},
+      {"id": "d", "text": "Dot", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer schuf die Skulptur 'Der Denker'?",
+    "explanation": "Die berühmte Bronzeskulptur 'Der Denker' wurde vom französischen Bildhauer Auguste Rodin geschaffen.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "kunst",
+    "tags": ["kunst"],
+    "options": [
+      {"id": "a", "text": "Auguste Rodin", "isCorrect": true},
+      {"id": "b", "text": "Donatello", "isCorrect": false},
+      {"id": "c", "text": "Michelangelo", "isCorrect": false},
+      {"id": "d", "text": "Constantin Brâncuși", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches Land hat die Form eines Stiefels?",
+    "explanation": "Die Apennin-Halbinsel, die den Großteil Italiens ausmacht, hat eine charakteristische Stiefelform.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "italien"],
+    "options": [
+      {"id": "a", "text": "Spanien", "isCorrect": false},
+      {"id": "b", "text": "Griechenland", "isCorrect": false},
+      {"id": "c", "text": "Italien", "isCorrect": true},
+      {"id": "d", "text": "Norwegen", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wofür ist der 'Turing-Test' bekannt?",
+    "explanation": "Der von Alan Turing vorgeschlagene Test soll feststellen, ob eine Maschine ein dem Menschen gleichwertiges Denkvermögen hat.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "ki"],
+    "options": [
+      {"id": "a", "text": "Er testet die Rechenleistung eines Computers", "isCorrect": false},
+      {"id": "b", "text": "Er testet, ob eine KI menschliches Denkvermögen imitieren kann", "isCorrect": true},
+      {"id": "c", "text": "Er testet die Sicherheit einer Software", "isCorrect": false},
+      {"id": "d", "text": "Er testet die Geschwindigkeit eines Algorithmus", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Aus welchem Land stammen die Olympischen Spiele?",
+    "explanation": "Die antiken Olympischen Spiele fanden in Olympia, Griechenland, statt und waren ein religiöses Fest zu Ehren des Zeus.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "sport"],
+    "options": [
+      {"id": "a", "text": "Italien", "isCorrect": false},
+      {"id": "b", "text": "Ägypten", "isCorrect": false},
+      {"id": "c", "text": "China", "isCorrect": false},
+      {"id": "d", "text": "Griechenland", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Was ist die Primfaktorzerlegung von 12?",
+    "explanation": "Die Zahl 12 lässt sich in das Produkt der Primzahlen 2, 2 und 3 zerlegen.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik"],
+    "options": [
+      {"id": "a", "text": "2 * 6", "isCorrect": false},
+      {"id": "b", "text": "3 * 4", "isCorrect": false},
+      {"id": "c", "text": "2 * 2 * 3", "isCorrect": true},
+      {"id": "d", "text": "1 * 12", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welches ist das bevölkerungsreichste Land der Welt?",
+    "explanation": "Indien hat China im Jahr 2023 als das bevölkerungsreichste Land der Welt abgelöst.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie", "rekorde"],
+    "options": [
+      {"id": "a", "text": "China", "isCorrect": false},
+      {"id": "b", "text": "Indien", "isCorrect": true},
+      {"id": "c", "text": "USA", "isCorrect": false},
+      {"id": "d", "text": "Indonesien", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was versteht man unter dem 'Domänen-Namen-System' (DNS)?",
+    "explanation": "Das DNS funktioniert wie ein Telefonbuch für das Internet und übersetzt für Menschen lesbare Namen (z.B. www.google.de) in maschinenlesbare IP-Adressen.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "netzwerk"],
+    "options": [
+      {"id": "a", "text": "Ein Dateisystem", "isCorrect": false},
+      {"id": "b", "text": "Ein System zur Vergabe von IP-Adressen", "isCorrect": false},
+      {"id": "c", "text": "Ein System zur Übersetzung von Domain-Namen in IP-Adressen", "isCorrect": true},
+      {"id": "d", "text": "Ein soziales Netzwerk", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer hat das Penicillin entdeckt?",
+    "explanation": "Alexander Fleming entdeckte 1928 zufällig die antibakterielle Wirkung des Schimmelpilzes Penicillium.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "medizin"],
+    "options": [
+      {"id": "a", "text": "Marie Curie", "isCorrect": false},
+      {"id": "b", "text": "Louis Pasteur", "isCorrect": false},
+      {"id": "c", "text": "Alexander Fleming", "isCorrect": true},
+      {"id": "d", "text": "Robert Koch", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wie viele Seiten hat ein Würfel?",
+    "explanation": "Ein Standard-Spielwürfel ist ein Hexaeder und hat somit sechs Seiten.",
+    "difficulty": "very-easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik", "geometrie"],
+    "options": [
+      {"id": "a", "text": "Vier", "isCorrect": false},
+      {"id": "b", "text": "Sechs", "isCorrect": true},
+      {"id": "c", "text": "Acht", "isCorrect": false},
+      {"id": "d", "text": "Zwölf", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welcher Ozean liegt zwischen Nordamerika und Europa?",
+    "explanation": "Der Atlantische Ozean trennt die Kontinente Europa und Afrika von Nord- und Südamerika.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geographie",
+    "tags": ["geographie"],
+    "options": [
+      {"id": "a", "text": "Pazifischer Ozean", "isCorrect": false},
+      {"id": "b", "text": "Indischer Ozean", "isCorrect": false},
+      {"id": "c", "text": "Atlantischer Ozean", "isCorrect": true},
+      {"id": "d", "text": "Arktischer Ozean", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wer schrieb 'Die Verwandlung'?",
+    "explanation": "Diese berühmte Erzählung, in der Gregor Samsa als Käfer erwacht, stammt von Franz Kafka.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "literatur",
+    "tags": ["literatur"],
+    "options": [
+      {"id": "a", "text": "Hermann Hesse", "isCorrect": false},
+      {"id": "b", "text": "Thomas Mann", "isCorrect": false},
+      {"id": "c", "text": "Franz Kafka", "isCorrect": true},
+      {"id": "d", "text": "Bertolt Brecht", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die Hauptaufgabe des Arbeitsspeichers (RAM) in einem Computer?",
+    "explanation": "RAM (Random Access Memory) dient als temporärer Speicher, auf den die CPU schnell zugreifen kann, um aktive Programme und Daten zu verwalten.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "hardware"],
+    "options": [
+      {"id": "a", "text": "Langfristige Datenspeicherung", "isCorrect": false},
+      {"id": "b", "text": "Ausführung von Programmen und Prozessen", "isCorrect": false},
+      {"id": "c", "text": "Kühlung des Prozessors", "isCorrect": false},
+      {"id": "d", "text": "Temporäre Speicherung von Daten für schnellen Zugriff", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Welches berühmte Schiff sank 1912 auf seiner Jungfernfahrt?",
+    "explanation": "Die RMS Titanic kollidierte mit einem Eisberg und sank im Nordatlantik.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte"],
+    "options": [
+      {"id": "a", "text": "Lusitania", "isCorrect": false},
+      {"id": "b", "text": "Bismarck", "isCorrect": false},
+      {"id": "c", "text": "Titanic", "isCorrect": true},
+      {"id": "d", "text": "Britannic", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Was ist die 'Goldene Zahl' (Phi)?",
+    "explanation": "Der Goldene Schnitt, oft mit dem griechischen Buchstaben Phi (φ) bezeichnet, beschreibt ein Teilungsverhältnis, das in Kunst und Natur als besonders harmonisch empfunden wird.",
+    "difficulty": "hard",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "mathematik",
+    "tags": ["mathematik"],
+    "options": [
+      {"id": "a", "text": "Eine irrationale Zahl mit dem Wert ca. 1,618", "isCorrect": true},
+      {"id": "b", "text": "Eine andere Bezeichnung für Pi", "isCorrect": false},
+      {"id": "c", "text": "Die größte bekannte Primzahl", "isCorrect": false},
+      {"id": "d", "text": "Eine ganze Zahl", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Wie nennt man die Lehre von den Pilzen?",
+    "explanation": "Die Mykologie ist der Zweig der Biologie, der sich mit der Erforschung von Pilzen befasst.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "naturwissenschaft",
+    "tags": ["naturwissenschaft", "biologie"],
+    "options": [
+      {"id": "a", "text": "Botanik", "isCorrect": false},
+      {"id": "b", "text": "Zoologie", "isCorrect": false},
+      {"id": "c", "text": "Mykologie", "isCorrect": true},
+      {"id": "d", "text": "Virologie", "isCorrect": false}
+    ]
+  },
+  {
+    "question": "Welche Stadt war die Hauptstadt des Römischen Reiches?",
+    "explanation": "Rom war das Zentrum und die Hauptstadt eines der größten Reiche der Weltgeschichte.",
+    "difficulty": "easy",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "geschichte",
+    "tags": ["geschichte", "rom"],
+    "options": [
+      {"id": "a", "text": "Athen", "isCorrect": false},
+      {"id": "b", "text": "Konstantinopel", "isCorrect": false},
+      {"id": "c", "text": "Alexandria", "isCorrect": false},
+      {"id": "d", "text": "Rom", "isCorrect": true}
+    ]
+  },
+  {
+    "question": "Was ist ein 'API-Endpunkt'?",
+    "explanation": "Ein API-Endpunkt ist eine definierte Adresse (URL), an die Anfragen gesendet werden können, um Daten von einem Server abzurufen oder dorthin zu senden.",
+    "difficulty": "medium",
+    "locale": "de-DE",
+    "audience": "adult",
+    "category": "informatik",
+    "tags": ["informatik", "api"],
+    "options": [
+      {"id": "a", "text": "Das Ende eines Programms", "isCorrect": false},
+      {"id": "b", "text": "Eine Sicherheitslücke", "isCorrect": false},
+      {"id": "c", "text": "Eine spezifische URL, um mit einer Software zu interagieren", "isCorrect": true},
+      {"id": "d", "text": "Ein Hardware-Anschluss", "isCorrect": false}
+    ]
+  }
+]
